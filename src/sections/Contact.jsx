@@ -11,7 +11,7 @@ export const Contact = () => {
     setResult("Sending...");
     const formData = new FormData(event.target);
 
-    formData.append("access_key", "YOUR_ACTUAL_KEY_HERE");
+    formData.append("access_key", "c204636b-9d2b-43fb-a560-fff5f051c7fa");
 
     try {
       const response = await fetch("https://api.web3forms.com/submit", {

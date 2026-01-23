@@ -24,7 +24,7 @@ const projects = [
     image: "/projects/project3.png",
     tags: ["React", "TMDB API", "JavaScript", "Tailwind CSS"],
     github: "https://github.com/prakash17frontend-code/movie-tmdb",
-    link: "#",
+    link: "https://movie-tmdb-14.netlify.app/",
   },
 ];
 

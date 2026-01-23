@@ -82,15 +82,22 @@ export const Hero = () => {
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-                <a href="#contact">
+                <a href="#contact" >
               <Button size="lg">
                 Contact Me <ArrowRight className="w-5 h-5" />
               </Button>
               </a>
+               <a
+               href="/PrakashFrontend.pdf"
+               download
+            target="_blank"
+           rel="noopener noreferrer"
+              >
               <AnimatedBorderButton>
                 <Download className="w-5 h-5" />
                 Download CV
               </AnimatedBorderButton>
+              </a>
             </div>
 
             {/* Social Links */}
